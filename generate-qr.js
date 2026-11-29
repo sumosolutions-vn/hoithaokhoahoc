@@ -62,15 +62,15 @@ async function buildPoster() {
   <image href="data:image/png;base64,${logoBase64}" x="340" y="106" width="520" height="120" preserveAspectRatio="xMidYMid meet"/>
 
   <!-- Seminar Header -->
-  <text x="600" y="304" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="24" font-weight="700" letter-spacing="2" fill="#FACC15">HỘI THẢO KHOA HỌC · THỨ BẢY, 28/11/2026</text>
-  <text x="600" y="346" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="22" font-weight="500" fill="#94A3B8">Học viện Chính trị quốc gia Hồ Chí Minh – Tỉnh ủy Thanh Hóa</text>
+  <text x="600" y="304" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="24" font-weight="700" letter-spacing="2" fill="#FACC15">HỘI THẢO KHOA HỌC · CHUYÊN ĐỀ LAE</text>
+  <text x="600" y="346" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="22" font-weight="500" fill="#94A3B8">Giải pháp Công nghệ UAV, Robotics &amp; Hệ sinh thái Kinh tế Tầm thấp</text>
 
   <!-- Main Title -->
   <text x="600" y="430" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="50" font-weight="800" fill="#FFFFFF">PHÁT TRIỂN KINH TẾ TẦM THẤP</text>
-  <text x="600" y="496" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="50" font-weight="800" fill="#FFFFFF">Ở THANH HÓA</text>
+  <text x="600" y="496" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="50" font-weight="800" fill="#FFFFFF">TẠI VIỆT NAM</text>
 
   <!-- Subtitle -->
-  <text x="600" y="554" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="22" font-weight="600" fill="#FACC15">ỨNG DỤNG ƯU TIÊN, THỂ CHẾ VÀ CƠ HỘI CHO DOANH NGHIỆP ĐỊA PHƯƠNG</text>
+  <text x="600" y="554" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="22" font-weight="600" fill="#FACC15">ỨNG DỤNG ƯU TIÊN, THỂ CHẾ VÀ CƠ HỘI CHO DOANH NGHIỆP</text>
   <rect x="544" y="590" width="112" height="4" fill="#FACC15"/>
 
   <!-- White QR Frame with Gold Border -->

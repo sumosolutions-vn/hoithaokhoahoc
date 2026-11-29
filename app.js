@@ -1,5 +1,5 @@
 /* ==========================================================================
-   CẤU HÌNH VIDEO THAM LUẬN — PHÁT TRIỂN KINH TẾ TẦM THẤP Ở THANH HÓA
+   CẤU HÌNH VIDEO THAM LUẬN — PHÁT TRIỂN KINH TẾ TẦM THẤP TẠI VIỆT NAM
    Bạn có thể đổi đường dẫn video bất kỳ lúc nào bằng cách thay trường `url`
    ========================================================================== */
 const VIDEOS = [
@@ -343,7 +343,7 @@ async function initQrUrl() {
         "Bạn đang xem ở localhost. Khi đưa trang web lên mạng, dán đường dẫn công khai vào ô trên để tải Poster QR.";
     }
   } else if (isFile) {
-    initialUrl = "https://lae-thanhhoa.example.com";
+    initialUrl = "https://lae-vietnam.example.com";
     qrUrlHint.textContent =
       "Dán đường dẫn trang web sau khi đưa lên mạng để xuất Poster QR quét được từ điện thoại.";
   } else {
@@ -420,22 +420,22 @@ btnDownloadPoster.addEventListener("click", async () => {
   // Seminar Kicker & Organizers
   ctx.fillStyle = "#FACC15";
   ctx.font = "700 24px 'Be Vietnam Pro', sans-serif";
-  ctx.fillText("HỘI THẢO KHOA HỌC · THỨ BẢY, 28/11/2026", W / 2, 304);
+  ctx.fillText("HỘI THẢO KHOA HỌC · CHUYÊN ĐỀ LAE", W / 2, 304);
 
   ctx.fillStyle = "#94A3B8";
   ctx.font = "500 22px 'Be Vietnam Pro', sans-serif";
-  ctx.fillText("Học viện Chính trị quốc gia Hồ Chí Minh – Tỉnh ủy Thanh Hóa", W / 2, 346);
+  ctx.fillText("Giải pháp Công nghệ UAV, Robotics & Hệ sinh thái Kinh tế Tầm thấp", W / 2, 346);
 
   // Main Title
   ctx.fillStyle = "#FFFFFF";
   ctx.font = "800 50px 'Be Vietnam Pro', sans-serif";
   ctx.fillText("PHÁT TRIỂN KINH TẾ TẦM THẤP", W / 2, 430);
-  ctx.fillText("Ở THANH HÓA", W / 2, 496);
+  ctx.fillText("TẠI VIỆT NAM", W / 2, 496);
 
   // Subtitle
   ctx.fillStyle = "#FACC15";
   ctx.font = "600 23px 'Be Vietnam Pro', sans-serif";
-  ctx.fillText("ỨNG DỤNG ƯU TIÊN, THỂ CHẾ VÀ CƠ HỘI CHO DOANH NGHIỆP ĐỊA PHƯƠNG", W / 2, 554);
+  ctx.fillText("ỨNG DỤNG ƯU TIÊN, THỂ CHẾ VÀ CƠ HỘI CHO DOANH NGHIỆP", W / 2, 554);
 
   // Gold divider
   ctx.fillStyle = "#FACC15";
@@ -485,7 +485,7 @@ btnDownloadPoster.addEventListener("click", async () => {
   const shortUrl = targetUrl.length > 52 ? targetUrl.slice(0, 49) + "..." : targetUrl;
   ctx.fillText(shortUrl, W / 2, urlPillY + 35);
 
-  triggerDownload(poster.toDataURL("image/png"), "poster-qr-kinh-te-tam-thap-thanh-hoa.png");
+  triggerDownload(poster.toDataURL("image/png"), "poster-qr-kinh-te-tam-thap.png");
   showToast("Đã tải nguyên Poster QR Hội thảo (PNG)");
 });
 

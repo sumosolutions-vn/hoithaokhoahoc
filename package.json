@@ -2,7 +2,7 @@
   "name": "hoithaokhoahoc-lae",
   "version": "1.0.0",
   "private": true,
-  "description": "Trang tư liệu 04 video & Poster QR Hội thảo Khoa học: Phát triển Kinh tế Tầm thấp ở Thanh Hóa — Công ty TNHH Sumo Robotics",
+  "description": "Trang tư liệu video & Poster QR Hội thảo Khoa học: Phát triển Kinh tế Tầm thấp tại Việt Nam — Công ty TNHH Sumo Robotics",
   "scripts": {
     "start": "node server.js",
     "qr": "node generate-qr.js"
