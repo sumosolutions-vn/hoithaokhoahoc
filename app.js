@@ -1,5 +1,5 @@
 /* ==========================================================================
-   CẤU HÌNH VIDEO THAM LUẬN — PHÁT TRIỂN KINH TẾ TẦM THẤP TẠI VIỆT NAM
+   CẤU HÌNH VIDEO THAM LUẬN — PHÁT TRIỂN KINH TẾ TẦM THẤP
    Bạn có thể đổi đường dẫn video bất kỳ lúc nào bằng cách thay trường `url`
    ========================================================================== */
 const VIDEOS = [
@@ -41,6 +41,15 @@ const VIDEOS = [
   },
   {
     code: "05",
+    category: "training",
+    tag: "Cuộc thi công nghệ UAV · SkyTrack Hackathon 2026",
+    title: "SkyTrack Hackathon 2026: SIM ESCAPE – Sân chơi UAV tự hành dành cho sinh viên công nghệ",
+    description:
+      "Toàn cảnh hành trình cuộc thi UAV tự hành SkyTrack Hackathon 2026: SIM ESCAPE do Trường Đại học Thủ Dầu Một phối hợp cùng SkyTrack tổ chức với sự đồng hành tài trợ của SUMO SOLUTIONS, VUTC UAV Complex và Viettel IDC. Quy tụ 119 đội thi và 595 thí sinh từ 29 trường đại học, cao đẳng, cuộc thi đưa sinh viên trải nghiệm từ mô phỏng thuật toán đến lập trình bay UAV tự hành thực tế, góp phần ươm mầm nhân lực công nghệ cho Kinh tế Tầm thấp (LAE).",
+    url: "https://www.youtube.com/watch?v=ygiizLY2Zj0",
+  },
+  {
+    code: "06",
     category: "infrastructure",
     tag: "Ứng dụng UAV · Lâm nghiệp & Môi trường",
     title: "Trồng Rừng Quy Nhơn — Ứng dụng UAV trong gieo trồng và phát triển bền vững",
@@ -49,7 +58,7 @@ const VIDEOS = [
     url: "https://www.youtube.com/watch?v=Y2Dp9eNiK3k",
   },
   {
-    code: "06",
+    code: "07",
     category: "infrastructure",
     tag: "Ứng dụng UAV · Hàng hải & Đường thủy",
     title: "Sông Lòng Tàu – Ứng dụng UAV đa phổ trong khảo sát và giám sát hành lang đường thủy",
@@ -343,7 +352,7 @@ async function initQrUrl() {
         "Bạn đang xem ở localhost. Khi đưa trang web lên mạng, dán đường dẫn công khai vào ô trên để tải Poster QR.";
     }
   } else if (isFile) {
-    initialUrl = "https://lae-vietnam.example.com";
+    initialUrl = "https://lae.example.com";
     qrUrlHint.textContent =
       "Dán đường dẫn trang web sau khi đưa lên mạng để xuất Poster QR quét được từ điện thoại.";
   } else {
@@ -420,26 +429,25 @@ btnDownloadPoster.addEventListener("click", async () => {
   // Seminar Kicker & Organizers
   ctx.fillStyle = "#FACC15";
   ctx.font = "700 24px 'Be Vietnam Pro', sans-serif";
-  ctx.fillText("HỘI THẢO KHOA HỌC · CHUYÊN ĐỀ LAE", W / 2, 304);
+  ctx.fillText("HỘI THẢO KHOA HỌC · CHUYÊN ĐỀ LAE", W / 2, 318);
 
   ctx.fillStyle = "#94A3B8";
   ctx.font = "500 22px 'Be Vietnam Pro', sans-serif";
-  ctx.fillText("Giải pháp Công nghệ UAV, Robotics & Hệ sinh thái Kinh tế Tầm thấp", W / 2, 346);
+  ctx.fillText("Giải pháp Công nghệ UAV, Robotics & Hệ sinh thái Kinh tế Tầm thấp", W / 2, 362);
 
   // Main Title
   ctx.fillStyle = "#FFFFFF";
-  ctx.font = "800 50px 'Be Vietnam Pro', sans-serif";
-  ctx.fillText("PHÁT TRIỂN KINH TẾ TẦM THẤP", W / 2, 430);
-  ctx.fillText("TẠI VIỆT NAM", W / 2, 496);
+  ctx.font = "800 54px 'Be Vietnam Pro', sans-serif";
+  ctx.fillText("PHÁT TRIỂN KINH TẾ TẦM THẤP", W / 2, 458);
 
   // Subtitle
   ctx.fillStyle = "#FACC15";
   ctx.font = "600 23px 'Be Vietnam Pro', sans-serif";
-  ctx.fillText("ỨNG DỤNG ƯU TIÊN, THỂ CHẾ VÀ CƠ HỘI CHO DOANH NGHIỆP", W / 2, 554);
+  ctx.fillText("ỨNG DỤNG ƯU TIÊN, THỂ CHẾ VÀ CƠ HỘI CHO DOANH NGHIỆP", W / 2, 524);
 
   // Gold divider
   ctx.fillStyle = "#FACC15";
-  ctx.fillRect(W / 2 - 56, 590, 112, 4);
+  ctx.fillRect(W / 2 - 56, 572, 112, 4);
 
   // Pure white QR Box with Gold Border (guaranteed fast camera scanning)
   const qrSize = 620;
@@ -448,7 +456,7 @@ btnDownloadPoster.addEventListener("click", async () => {
 
   const boxSize = 680;
   const boxX = (W - boxSize) / 2;
-  const boxY = 640;
+  const boxY = 628;
 
   roundRect(ctx, boxX, boxY, boxSize, boxSize, 20);
   ctx.fillStyle = "#FFFFFF";
