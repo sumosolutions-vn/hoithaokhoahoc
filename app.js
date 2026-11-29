@@ -52,18 +52,18 @@ const VIDEOS = [
     code: "06",
     category: "infrastructure",
     tag: "Ứng dụng UAV · Lâm nghiệp & Môi trường",
-    title: "Trồng Rừng Quy Nhơn — Ứng dụng UAV trong gieo trồng và phát triển bền vững",
+    title: "Thống kê Lâm nghiệp thiệt hại sau bão lũ – Ứng dụng UAV trong khảo sát và quản lý rừng",
     description:
-      "Thực tiễn triển khai thiết bị bay không người lái (UAV) của Sumo Robotics hỗ trợ trồng rừng tại Quy Nhơn, mở ra hướng ứng dụng kinh tế tầm thấp trong lâm nghiệp và bảo vệ môi trường.",
+      "Thực tiễn triển khai thiết bị bay không người lái (UAV) của Sumo Robotics hỗ trợ khảo sát, thống kê diện tích lâm nghiệp thiệt hại sau bão lũ, mở ra hướng ứng dụng kinh tế tầm thấp trong quản lý lâm nghiệp và bảo vệ môi trường.",
     url: "https://www.youtube.com/watch?v=Y2Dp9eNiK3k",
   },
   {
     code: "07",
     category: "infrastructure",
-    tag: "Ứng dụng UAV · Hàng hải & Đường thủy",
-    title: "Sông Lòng Tàu – Ứng dụng UAV đa phổ trong khảo sát và giám sát hành lang đường thủy",
+    tag: "Ứng dụng UAV · Môi trường & Hàng hải",
+    title: "Xử lý sự cố tràn dầu rừng ngập mặn Cần Giờ – Ứng dụng UAV đa phổ trong khảo sát và giám sát môi trường",
     description:
-      "Thực tiễn triển khai giải pháp UAV tích hợp cảm biến đa phổ của SUMO SOLUTIONS trên tuyến sông Lòng Tàu, khảo sát hành lang dài khoảng 60 km, thu thập và phân tích dữ liệu NDVI, GNDVI, NDRE nhằm đánh giá sức khỏe thảm thực vật, giám sát biến động môi trường và hỗ trợ quản lý hạ tầng hàng hải với chi phí tối ưu.",
+      "Thực tiễn triển khai giải pháp UAV tích hợp cảm biến đa phổ của SUMO SOLUTIONS phục vụ xử lý sự cố tràn dầu tại khu vực rừng ngập mặn Cần Giờ, khảo sát hành lang dài khoảng 60 km, thu thập và phân tích dữ liệu NDVI, GNDVI, NDRE nhằm đánh giá sức khỏe thảm thực vật và giám sát biến động môi trường với chi phí tối ưu.",
     url: "https://www.youtube.com/watch?v=didtaPL4JT4",
   },
 ];
